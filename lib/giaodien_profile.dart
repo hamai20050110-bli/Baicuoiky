@@ -169,7 +169,7 @@ String get email => '23T1020147@husc.edu.vn';
 
   @override
   Widget build(BuildContext context) {
-    final avatar = widget.userProfile['image']?.toString() ?? '';
+    final _ = widget.userProfile['image']?.toString() ?? '';
 
     return Scaffold(
       backgroundColor: darkMode
